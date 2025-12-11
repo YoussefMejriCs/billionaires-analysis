@@ -12,7 +12,7 @@ def clean_data(df):
 def run_app():
     st.set_page_config(page_title="Billionaire Insights", layout="wide", page_icon="💰")
 
-    data_file = 'billionaires.csv'
+    data_file = 'Billionaires.csv'
     if not os.path.exists(data_file):
         st.error(f"Data file '{data_file}' not found. Please place the CSV file in the same directory.")
         st.stop()
